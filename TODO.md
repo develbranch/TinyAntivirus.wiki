@@ -4,4 +4,9 @@ This list puts together some important features/fixes we want to see in the futu
 - [ ] Update scan modules:
   - [ ] Detect and disinfect Virut polymorphic virus.
   - [ ] Detect and disinfect Polip polymorphic virus.
+- [ ] Support other archive formats:
+  - [ ] RAR
+  - [ ] 7z
+  - [ ] gzip
+  - [ ] cab
 - [ ] Linux
